@@ -44,7 +44,7 @@
     "vue": "^2.6.11",
     "vue-class-component": "^7.2.2",
     "vue-count-to": "^1.0.13",
-    "vue-i18n": "^8.15.3",
+    "vue-i18n": "^11.4.22",
     "vue-image-crop-upload": "^2.5.0",
     "vue-property-decorator": "^8.4.0",
     "vue-router": "^3.1.5",
